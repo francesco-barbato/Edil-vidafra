@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Edil Vi.Da.Fra">
+  <rect width="128" height="128" rx="26" fill="#FFFFFF"/>
+  <g transform="translate(12.04 25.80) scale(0.86)">
+    <g fill="none" stroke="#191970" stroke-width="8.79">
+      <path d="M 11.45 74.75 C 61.31 66.48, 73.30 65.15, 110.66 72.59" stroke-linecap="round"/>
+      <path d="M 29.12 35.83 L 29.12 71.88" stroke-linecap="butt"/>
+      <path d="M 88.73 35.48 L 88.73 68.90" stroke-linecap="butt"/>
+    </g>
+    <g fill="none" stroke="#800020" stroke-width="8.79" stroke-linecap="round">
+      <path d="M 60.50 13.56 C 83.02 30.34, 97.94 42.98, 102.44 47.04"/>
+      <path d="M 17.61 46.99 C 32.14 32.67, 42.98 21.40, 69.88 8.92"/>
+    </g>
+  </g>
+</svg>
